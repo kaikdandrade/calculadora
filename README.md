@@ -14,7 +14,7 @@ O projeto conta com estado de energia `ON/OFF`, operações básicas, suporte a 
 
 Acesse o projeto publicado no GitHub Pages:
 
-👉 **[Abrir Demontração](https://kaikdandrade.github.io/Calculadora/)**
+👉 **[Abrir Demontração](https://kaikdandrade.github.io/calculadora/)**
 
 ## 📌 Sobre o projeto
 
