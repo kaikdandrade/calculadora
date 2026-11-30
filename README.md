@@ -10,11 +10,11 @@ Uma calculadora web com visual moderno, interface 3D/neon e lógica desenvolvida
 
 O projeto conta com estado de energia `ON/OFF`, operações básicas, suporte a teclado físico, tratamento de expressões com parênteses, histórico do cálculo e uma interface estilizada com efeito futurista.
 
-## 🔗 Demo
+## 🔗 Demonstração
 
 Acesse o projeto publicado no GitHub Pages:
 
-👉 **[Abrir Demontração](https://kaikdandrade.github.io/calculadora/)**
+👉 **[Abrir Demo](https://kaikdandrade.github.io/calculadora/)**
 
 ## 📌 Sobre o projeto
 
